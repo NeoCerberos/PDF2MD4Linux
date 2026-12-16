@@ -1,0 +1,13 @@
+[Unit]
+Description=PDF zu Markdown Auto-Konverter (Watch-Folder)
+Documentation=https://github.com/YOUR-USERNAME/pdf2md-watch
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/pdf2md-watch/pdf2md_watch.py %h/PDF-MD-Watch --md-folder %h/PDF-MD-Watch/md
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
