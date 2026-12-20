@@ -1,3 +1,4 @@
+# pdf2md-watch
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Ubuntu-orange.svg)](#voraussetzungen)
@@ -71,6 +72,7 @@ python3 pdf2md_watch.py [ORDNER] [OPTIONEN]
 | `--no-existing` | Beim Start vorhandene PDFs ignorieren | aus |
 | `--once` | Einmal konvertieren und beenden | aus |
 | `--no-prompt` | Interaktive Ordnerabfrage unterdrücken | aus |
+| `--stop` | Laufenden Daemon zuverlässig beenden | – |
 | `--version` | Version anzeigen | – |
 
 **Interaktive Auswahl:** Startet man das Skript in einem Terminal ohne Argumente, werden Watch-Ordner und MD-Zielordner live abgefragt (Enter übernimmt jeweils den Standard). Im systemd-Service-Betrieb entfällt die Abfrage automatisch, da dort kein Terminal verfügbar ist.
