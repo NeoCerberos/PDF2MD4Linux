@@ -109,4 +109,4 @@ Issues und Pull Requests sind willkommen. Bitte Änderungen in `CHANGELOG.md` do
 
 ## Lizenz
 
-[MIT](LICENSE)
+[MIT](LICENSE) © Benny Teichmann
