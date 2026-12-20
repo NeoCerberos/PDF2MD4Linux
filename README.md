@@ -109,4 +109,4 @@ Issues und Pull Requests sind willkommen. Bitte Änderungen in `CHANGELOG.md` do
 
 ## Lizenz
 
-[MIT](LICENSE) © Benny Teichmann
+[MIT](LICENSE) © NeoCerberos
